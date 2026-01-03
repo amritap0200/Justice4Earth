@@ -1,0 +1,115 @@
+6<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Climate Justice Homepage</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutUs.html">About Us</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="game.html">Green Goals Arena</a></li>
+          <li>
+            <a href="youthclimatemovements.html">Youth Climate Movements</a>
+          </li>
+          <li><a href="personalaccounts.html">Personal Accounts</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h1 class="main-title">Justice4Earth</h1>
+
+      <section class="countdown-section">
+        <div id="doomsday-box">
+          <h2>Doomsday Countdown</h2>
+          <p class="doomsday-warning">Doomsday isn't a myth, it's on the calendar. Don't watch the world burn. Act NOW.</p>
+          <p id="countdown">Loading...</p>
+        </div>
+
+        <div class="audio-bar">
+        <audio controls>
+          <source
+            src="greek-63780375-77e6-4f91-bc67-b2eab738ad51_xqCT7QR4.mp3"
+            type="audio/mpeg"
+          />
+        </audio>
+      </div>
+
+      </section>
+
+      <section class="about-section">
+        <h3>
+          Welcome to our Climate Justice initiative homepage! We are dedicated
+          to raising awareness about climate change and advocating for
+          environmental justice.
+        </h3>
+      </section>
+
+      <section class="get-involved-section">
+        <h2>Get Involved</h2>
+        <p>
+          Join us in our mission to combat climate change. Learn how you can
+          contribute to a sustainable future.
+        </p>
+      </section>
+
+      <section class="events-section">
+        <h2>Upcoming Events</h2>
+        <ul>
+          <li>World Wildlife Day - March 3</li>
+          <li>Global Recycling Day - March 18</li>
+          <li>World Planting Day - March 21</li>
+          <li>International Day of Zero Waste - March 30</li>
+          <li>Earth Day - April 22</li>
+          <li>World Environment Day - June 5</li>
+          <li>World Oceans Day - June 8</li>
+          <li>World Cleanup Day - Third Saturday in September</li>
+          <li>World Environmental Health Day - September 26</li>
+          <li>International Day of Climate Action - October 24</li>
+      </section>
+    </main>
+
+    <script>
+      const deadline = new Date("December 31, 2030 23:59:59").getTime();
+      const x = setInterval(function () {
+        const now = new Date().getTime();
+        const t = deadline - now;
+
+        const days = Math.floor(t / (1000 * 60 * 60 * 24));
+        const hours = Math.floor(
+          (t % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+        );
+        const minutes = Math.floor((t % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((t % (1000 * 60)) / 1000);
+
+        document.getElementById("countdown").innerHTML =
+          "Time left: " +
+          days +
+          "d " +
+          hours +
+          "h " +
+          minutes +
+          "m " +
+          seconds +
+          "s ";
+
+        if (t < 0) {
+          clearInterval(x);
+          document.getElementById("countdown").innerHTML =
+            "Time's up. Act now!";
+        }
+      }, 1000);
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

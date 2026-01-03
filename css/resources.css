@@ -1,0 +1,118 @@
+:root {
+  --dark-brown: #180404;
+  --brown: #5d382f;
+  --earthy-tan: #a86658;
+  --deep-red: #760f13;
+  --bright-red: #d72320;
+  --cream: #fbe9dc;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", sans-serif;
+  background-color: var(--cream);
+  color: var(--dark-brown);
+}
+
+h2 {
+  text-align: center;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+nav ul li a {
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+html {
+  background-color: #ebded1;
+}
+
+.resource-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+#countdown {
+  margin-top: 1em;
+  font-size: 1.2em;
+  color: var(--brown);
+}
+
+.nav {
+  position: absolute;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  font-family: Times New Roman;
+  background: #f2eadc;
+  color: #180404;
+  transition: left 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+nav ul li a {
+  color: #180404;
+}
+
+nav.open {
+  left: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+nav ul li {
+  margin: 20px 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #555;
+}
+
+.menu-toggle {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 1000;
+  background: #f2eadc;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: color 0.3s ease;
+}
+
+.menu-toggle:hover {
+  background: #e4d7c5;
+}
+
+.menu-toggle.active {
+  color: white;
+}
+
+footer {
+  padding: 1em;
+  text-align: center;
+  background-color: var(--bright-red);
+  color: white;
+  font-size: 0.9em;
+  font-family: "Trebuchet MS", sans-serif;
+}

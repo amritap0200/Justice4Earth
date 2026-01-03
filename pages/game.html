@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Climate Quiz & To-Do</title>
+    <link rel="stylesheet" href="game.css" />
+    <style>
+      .done {
+        text-decoration: line-through;
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutUs.html">About Us</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="game.html">Green Goals Arena</a></li>
+          <li>
+            <a href="youthclimatemovements.html">Youth Climate Movements</a>
+          </li>
+          <li><a href="personalaccounts.html">Personal Accounts</a></li>
+        </ul>
+      </nav>
+
+      <script type="module" src="index.mjs"></script>
+    </header>
+
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Funvironment Zone</title>
+        <link rel="stylesheet" href="game.css" />
+      </head>
+      <body>
+            
+          </div>
+          <nav>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="resources.html">Resources</a></li>
+              <li class="active"><a href="#">Funvironment Zone</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <main>
+          <section class="todo-section">
+            <h2>Eco-Friendly To-Do List</h2>
+            <input
+              type="text"
+              id="taskInput"
+              placeholder="Add your sustainable task..."
+            />
+            <button onclick="addTask()">Add</button>
+            <ul id="taskList"></ul>
+          </section>
+
+          <section class="games-section">
+            <h2>Eco-Quiz</h2>
+            <div class="game">
+              <p>
+                <strong>Greenhouse Gas Alert:</strong> What gas is primarily
+                responsible for global warming?
+              </p>
+              <button onclick="showMessage('q1', 'Oxygen')">Oxygen</button>
+              <button onclick="showMessage('q1', 'Carbon Dioxide')">
+                Carbon Dioxide
+              </button>
+              <button onclick="showMessage('q1', 'Nitrogen')">Nitrogen</button>
+              <p id="q1Message" class="feedback-message"></p>
+            </div>
+
+            <!-- Game 2 -->
+            <div class="game">
+              <p>
+                <strong>Power Pick:</strong> Which of these is a renewable
+                energy source?
+              </p>
+              <button onclick="showMessage('q2', 'Coal')">Coal</button>
+              <button onclick="showMessage('q2', 'Natural Gas')">
+                Natural Gas
+              </button>
+              <button onclick="showMessage('q2', 'Solar Power')">
+                Solar Power
+              </button>
+              <p id="q2Message" class="feedback-message"></p>
+            </div>
+
+            <!-- Game 3 -->
+            <div class="game">
+              <p>
+                <strong>Daily Choices:</strong> What can individuals do to
+                reduce their carbon footprint?
+              </p>
+              <button onclick="showMessage('q3', 'Drive more')">
+                Drive more
+              </button>
+              <button onclick="showMessage('q3', 'Eat more meat')">
+                Eat more meat
+              </button>
+              <button onclick="showMessage('q3', 'Use public transport')">
+                Use public transport
+              </button>
+              <p id="q3Message" class="feedback-message"></p>
+            </div>
+
+            <!-- Game 4 -->
+            <div class="game">
+              <p>
+                <strong>Justice Defined:</strong> What best describes climate
+                justice?
+              </p>
+              <button onclick="showMessage('q4', 'Emissions only')">
+                Focusing solely on reducing carbon emissions.
+              </button>
+              <button onclick="showMessage('q4', 'Equity')">
+                Recognizing the disproportionate impact of climate change on
+                vulnerable populations and advocating for equitable solutions.
+              </button>
+              <button onclick="showMessage('q4', 'Economy first')">
+                Prioritizing economic growth over environmental concerns.
+              </button>
+              <p id="q4Message" class="feedback-message"></p>
+            </div>
+
+            <!-- Game 5 -->
+            <div class="game">
+              <p>
+                <strong>Sustainable Thinking:</strong> Which of the following is
+                NOT a core principle of sustainable development?
+              </p>
+              <button onclick="showMessage('q5', 'Equity')">
+                Intergenerational equity
+              </button>
+              <button onclick="showMessage('q5', 'Protection')">
+                Environmental protection
+              </button>
+              <button onclick="showMessage('q5', 'Growth')">
+                Economic growth at all costs
+              </button>
+              <p id="q5Message" class="feedback-message"></p>
+            </div>
+
+            <!-- Game 6 -->
+            <div class="game">
+              <p>
+                <strong>Goal Getters:</strong> What are the "Sustainable
+                Development Goals" (SDGs)?
+              </p>
+              <button onclick="showMessage('q6', 'Conservation only')">
+                A set of global goals focused on environmental conservation.
+              </button>
+              <button onclick="showMessage('q6', 'UN 17 Goals')">
+                A set of 17 interconnected goals adopted by the UN to achieve a
+                better and more sustainable future for all.
+              </button>
+              <button onclick="showMessage('q6', 'Emissions pact')">
+                A set of international agreements focused on reducing greenhouse
+                gas emissions.
+              </button>
+              <p id="q6Message" class="feedback-message"></p>
+            </div>
+
+            <!-- Game 7 -->
+            <div class="game">
+              <p>
+                <strong>Greenhouse Roleplay:</strong> What is the primary role
+                of greenhouse gases?
+              </p>
+              <button onclick="showMessage('q7', 'Energy balance')">
+                They absorb and release energy, regulating Earth's temperature.
+              </button>
+              <button onclick="showMessage('q7', 'Solar filter')">
+                They filter out harmful solar radiation.
+              </button>
+              <button onclick="showMessage('q7', 'Clean energy')">
+                They are a major component of clean energy.
+              </button>
+              <p id="q7Message" class="feedback-message"></p>
+            </div>
+
+            <!-- Game 8 -->
+            <div class="game">
+              <p>
+                <strong>Adaptation Actions:</strong> Which is an example of
+                climate change adaptation?
+              </p>
+              <button onclick="showMessage('q8', 'Renewables')">
+                Shifting to renewable energy sources.
+              </button>
+              <button onclick="showMessage('q8', 'Seawalls')">
+                Building seawalls to protect coastal communities.
+              </button>
+              <button onclick="showMessage('q8', 'Carbon capture')">
+                Investing in carbon capture technology.
+              </button>
+              <p id="q8Message" class="feedback-message"></p>
+            </div>
+
+            <script>
+              function showMessage(id, answer) {
+                const correctAnswers = {
+                  q1: "Carbon Dioxide",
+                  q2: "Solar Power",
+                  q3: "Use public transport",
+                  q4: "Equity",
+                  q5: "Growth",
+                  q6: "UN 17 Goals",
+                  q7: "Energy balance",
+                  q8: "Seawalls",
+                };
+                const feedback = document.getElementById(id + "Message");
+                if (answer === correctAnswers[id]) {
+                  feedback.textContent =
+                    "✅ Great job! That's the correct answer.";
+                } else {
+                  feedback.textContent =
+                    "❌ Not quite. Try again or think deeper!";
+                }
+              }
+            </script>
+          </section>
+        </main>
+
+        <script>
+          function checkAnswers() {
+            const q1 = document.querySelector('input[name="q1"]:checked');
+            const q2 = document.querySelector('input[name="q2"]:checked');
+            const q3 = document.querySelector('input[name="q3"]:checked');
+            const result = document.getElementById("result");
+            let score = 0;
+            if (q1 && q1.value === "b") score++;
+            if (q2 && q2.value === "b") score++;
+            if (q3 && q3.value === "b") score++;
+            result.textContent = `You got ${score}/3 correct!`;
+          }
+
+          function addTask() {
+            const input = document.getElementById("taskInput");
+            const task = input.value.trim();
+            if (task) {
+              const li = document.createElement("li");
+              li.textContent = task;
+              li.addEventListener("click", () => {
+                li.classList.toggle("done");
+                if (li.classList.contains("done")) {
+                  alert(
+                    "Good Job! We're moving closer to climate sustainability 🌱"
+                  );
+                }
+              });
+              document.getElementById("taskList").appendChild(li);
+              input.value = "";
+            }
+          }
+        </script>
+      </body>
+    </html>
+
+    <footer>
+      <p>&copy; Justice4Earth</p>
+    </footer>
+
+    <script>
+      function checkAnswers() {
+        const results = [];
+        const q1 = document.querySelector('input[name="q1"]:checked');
+        const q2 = document.querySelector('input[name="q2"]:checked');
+        const q3 = document.querySelector('input[name="q3"]:checked');
+
+        if (!q1 || !q2 || !q3) {
+          document.getElementById("result").textContent =
+            "Please answer all questions.";
+          return;
+        }
+
+        if (q1.value === "b") results.push(true);
+        if (q2.value === "c") results.push(true);
+        if (q3.value === "c") results.push(true);
+
+        document.getElementById("result").textContent =
+          results.length === 3
+            ? "Excellent! You know your climate facts! 🌿"
+            : "Some answers were incorrect. Try again.";
+      }
+
+      const suggestions = [
+        "Switch off unused lights",
+        "Carry a reusable water bottle",
+        "Use public transportation",
+        "Avoid fast fashion",
+        "Compost food waste",
+        "Plant a tree",
+        "Limit meat consumption",
+        "Support local produce",
+        "Recycle plastic responsibly",
+      ];
+
+      window.onload = function () {
+        const taskList = document.getElementById("taskList");
+        suggestions.forEach((task) => {
+          const li = document.createElement("li");
+          li.textContent = task;
+          li.addEventListener("click", () => toggleTaskDone(li));
+          taskList.appendChild(li);
+        });
+      };
+
+      function addTask() {
+        const input = document.getElementById("taskInput");
+        const task = input.value.trim();
+        if (task) {
+          const li = document.createElement("li");
+          li.textContent = task;
+          li.addEventListener("click", () => toggleTaskDone(li));
+          document.getElementById("taskList").appendChild(li);
+          input.value = "";
+        }
+      }
+
+      function toggleTaskDone(li) {
+        li.classList.toggle("done");
+        if (li.classList.contains("done")) {
+          alert("Good Job! We're moving closer to climate sustainability. 🌱");
+        }
+      }
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
